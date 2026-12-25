@@ -43,6 +43,16 @@ The measurement ID comes from `NEXT_PUBLIC_GA_MEASUREMENT_ID` in `.env`, or from
 Events sent: `whatsapp_click`, `call_click`, `email_click`, `directions_click`, `book_click`, `view_room`, `choose_room`, `choose_dates`, `wipe_glass`, `forest_sound`.
 In Google Analytics, open Admin, then Key events, and mark `whatsapp_click` and `call_click`. Those are your booking requests.
 
+## Google reviews
+
+The page shows eight reviews with the reviewers' small Google pictures. To show live reviews with full-size pictures:
+
+1. In Google Cloud, enable **Places API (New)** and create an API key limited to that API.
+2. Set a daily request limit on it, because Google charges for reviews beyond its free monthly amount.
+3. In Netlify, add the key as `GOOGLE_PLACES_API_KEY` under Environment variables, then redeploy.
+
+Never put this key in the code. Google returns up to five reviews at a time.
+
 ## Slow or lost connections
 
 - All text, prices and contact links are in the HTML, so they show before any script or photo.

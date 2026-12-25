@@ -43,7 +43,7 @@ header nav a{position:relative;padding:12px 0}header nav a::after{content:"";pos
 .hero{--W:max(108vw,calc(108vh*1.55));--W:max(108vw,calc(108lvh*1.55));min-height:340px;touch-action:pan-y;overflow:hidden;color:#fff;background:linear-gradient(#1f5ca6,#2868b1 40%)}
 .hero>*{position:absolute}
 .scene{inset:0;transform-origin:50% 60%;will-change:transform}
-.ridge{position:absolute;left:50%;bottom:0;width:var(--W);height:auto;aspect-ratio:2800/1305;transform:translateX(-50%)}.ridge.up0{bottom:calc(var(--W)*.13714);aspect-ratio:2800/921}.hero canvas{position:absolute;inset:0;width:100%;height:100%;display:none}.hero.gl canvas{display:block}.hero.gl .ridge{visibility:hidden}
+.ridge{position:absolute;left:50%;bottom:0;width:var(--W);height:auto;aspect-ratio:2800/1305;transform:translateX(-50%)}.ridge.up0{bottom:calc(var(--W)*.13714);aspect-ratio:2800/921}.hero canvas{position:absolute;inset:0;width:100%;height:100%;display:none}.hero.gl canvas{display:block}.hero.gl .up0,.hero.gl.off .ridge{visibility:hidden}
 .name{position:absolute;left:0;right:0;top:13svh;text-align:center;font:400 min(33vw,48svh)/.8 var(--serif);letter-spacing:-.06em;padding-right:.06em}
 .name>#nmi{display:block;transform:translateY(calc(var(--in,0)*1svh))}.name i{display:inline-block;font-style:normal;font-weight:var(--w,400)}
 .fog{left:-20%;width:240%;background:var(--fog) 0 50%/50% 100% repeat-x;animation:fog 70s linear infinite}@keyframes fog{to{transform:translateX(-50%)}}
@@ -53,7 +53,7 @@ header nav a{position:relative;padding:12px 0}header nav a::after{content:"";pos
 .lead p{font:500 clamp(25px,2.4vw,40px)/1.12 var(--serif);max-width:15em}.lead .btn{background:#fff;color:var(--deep)}
 .hero::after{content:"";position:absolute;inset:68% 0 0;background:linear-gradient(#0b211900,#0b2119a6);pointer-events:none;z-index:1}
 .veil{inset:-4px;background:var(--white);opacity:0;z-index:4;pointer-events:none}
-@media(max-width:700px) and (max-aspect-ratio:4/5){.hero{--W:calc(100vh*1.55);--W:calc(100lvh*1.55)}.ridge{left:20%;transform:none;margin-left:calc(var(--W)*-.13)}#land .ridge{width:calc(var(--W)*.56);aspect-ratio:1792/1491}}@media(max-width:700px){.name{font-size:42vw;top:24svh}.lead .btn{width:100%}.lead p{display:none}}
+@media(max-width:700px) and (max-aspect-ratio:4/5){.hero{--W:calc(100vh*1.55);--W:calc(100lvh*1.55)}.ridge{left:20%;transform:none;margin-left:calc(var(--W)*-.13)}#land .ridge{width:calc(var(--W)*.56);aspect-ratio:2240/1864}}@media(max-width:700px){.name{font-size:42vw;top:24svh}.lead .btn{width:100%}.lead p{display:none}}
 @media(max-width:1080px){.dial{order:-1;margin:0 auto}.lead{justify-content:center}.lead p{margin-right:auto}}
 
 /* ---- Opening words ---- */
@@ -112,7 +112,7 @@ html:not(.still) .air{margin-top:-34svh}.still .air{padding-top:var(--v)}
 /* ---- Guest words ---- */
 .gu{background:var(--deep);color:#fff;padding:clamp(60px,8vw,130px) 0 var(--v);overflow:hidden}.gh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 60px;padding:0 var(--g);margin-bottom:clamp(36px,5vw,80px)}.gh .gr{display:flex;align-items:center;gap:16px;text-decoration:none;line-height:1.35}.gh .gr b{font:400 clamp(56px,6vw,96px)/.8 var(--serif);color:var(--gold);letter-spacing:-.03em}.gh .gr:hover span{text-decoration:underline;text-underline-offset:4px}
 .mq{touch-action:pan-y;cursor:grab;display:flex;width:max-content;will-change:transform}
-.mq li{width:min(80vw,560px);padding:0 clamp(24px,3.4vw,60px);border-left:1px solid #ffffff38}.mq blockquote{font:400 clamp(29px,2.9vw,48px)/1.12 var(--serif);min-height:3.4em}.mq p{margin-top:20px;color:var(--gold)}
+.mq li{width:min(80vw,560px);padding:0 clamp(24px,3.4vw,60px);border-left:1px solid #ffffff38}.mq blockquote{font:400 clamp(29px,2.9vw,48px)/1.12 var(--serif);min-height:3.4em}.mq p{margin-top:20px;color:var(--gold)}.mq .who{display:flex;align-items:center;gap:14px}.mq .who img{flex:none;width:44px;height:44px;border-radius:50%;background:#ffffff1f}.mq .who a{color:inherit;text-decoration:none}.mq .who a:hover{text-decoration:underline;text-underline-offset:4px}.mq .who small{display:block;font-size:15px;color:var(--mist)}.mq .sr{margin-left:10px;letter-spacing:.08em}.gn2{padding:26px var(--g) 0;color:var(--mist);max-width:none}
 .still .gu{overflow-x:auto}
 
 /* ---- Events ---- */

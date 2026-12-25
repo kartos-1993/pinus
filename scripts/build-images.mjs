@@ -19,8 +19,8 @@ const WIDTHS = [480, 800, 1200, 1800, 2600];
 
 /** Photos that need something other than the defaults. */
 const SPECIAL = {
-  ridge: { widths: [1600, 3200], avif: 62, webp: 84, sharpColour: true },
-  "ridge-phone": { widths: [900, 1792], avif: 60, webp: 82, sharpColour: true },
+  ridge: { widths: [1600, 2600, 4000], avif: 62, webp: 84, sharpColour: true },
+  "ridge-phone": { widths: [900, 1500, 2240], avif: 60, webp: 82, sharpColour: true },
   // Leaves and stone hide compression well, so these can be lighter.
   hill: { avif: 46 },
   "hill-tall": { avif: 45 },
@@ -48,7 +48,7 @@ for (const file of (await readdir(SRC)).sort()) {
   const { width, height, hasAlpha } = await sharp(input).metadata();
   const widths = (spec.widths ?? WIDTHS).filter((w) => w < width);
   if (!widths.length || width > widths[widths.length - 1] * 1.15) widths.push(width);
-  const sizes = [...new Set(widths)].filter((w) => w <= 3200 || name === "treeline");
+  const sizes = [...new Set(widths)].filter((w) => w <= 4000 || name === "treeline");
 
   for (const w of sizes) {
     for (const [ext, options] of [
