@@ -1,78 +1,56 @@
 import type { Metadata, Viewport } from "next";
-import { Marcellus, Jost } from "next/font/google";
-import GoogleAnalytics from "@/components/google-analytics";
+import localFont from "next/font/local";
+import Analytics from "@/components/Analytics";
+import { site } from "@/lib/site";
+import "./globals.css";
+import "./pages.css";
 
-import "../styles/Home.scss";
-import "../styles/globals.css";
-import "swiper/css";
-import "swiper/css/pagination";
-import "swiper/css/navigation";
-
-const sourceSans3 = Jost({
-  subsets: ["latin"],
-  weight: ["300", "400", "500"],
-  variable: "--font-source_sans_3",
+const serif = localFont({
+  src: "./fonts/cormorant-latin-wght-normal.woff2",
+  weight: "300 700",
+  variable: "--font-serif",
+  display: "swap",
+  adjustFontFallback: "Times New Roman",
 });
-
-const cormorantGaramond = Marcellus({
-  subsets: ["latin"],
-  style: "normal",
-  weight: ["400"],
-  variable: "--font-comorant_garamond",
+const sans = localFont({
+  src: "./fonts/figtree-latin-wght-normal.woff2",
+  weight: "300 900",
+  variable: "--font-sans",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Pinus Hotel | Luxury Stay in Daman",
-  description:
-    "Luxury hotel in Daman with scenic views and premium amenities. Book your stay for a memorable experience.",
-  alternates: {
-    canonical: "https://www.pinushotel.com.np/",
-  },
+  metadataBase: new URL(site.url),
+  title: { default: "Pinus Hotel, Daman, Nepal", template: "%s | Pinus Hotel" },
+  applicationName: site.name,
   icons: {
-    icon: "/favicon.ico",
+    icon: [
+      { url: "/favicon.ico", sizes: "48x48" },
+      { url: "/icon0.svg", type: "image/svg+xml" },
+    ],
     apple: "/apple-touch-icon.png",
   },
-  openGraph: {
-    title: "Pinus Hotel | Luxury Stay in Daman",
-    description: "Premium hospitality with scenic views.",
-    url: "https://www.pinushotel.com.np",
-    siteName: "Pinus Hotel",
-    locale: "en_IN",
-    type: "website",
-    images: [
-      {
-        url: "https://www.pinushotel.com.np/og-image.webp",
-        width: 1200,
-        height: 630,
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Pinus Hotel",
-    description: "Luxury resort with breathtaking views.",
-    images: ["https://www.pinushotel.com.np/twitter-image.webp"],
-  },
+  formatDetection: { telephone: false },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
 };
 
-export const viewport: Viewport = {
-  themeColor: "#14532d",
-};
+export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#17402f" };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-  const gaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
+/* Runs before the first paint: reads the visitor's motion setting and how good the connection is. */
+const early = `(function(d){var k='';try{k=localStorage.getItem('pinus-motion')}catch(e){}
+if(k!=='on'&&matchMedia('(prefers-reduced-motion:reduce)').matches)d.classList.add('calm');
+var n=navigator.connection||{};if(n.saveData||/2g|3g/.test(n.effectiveType||''))d.classList.add('slow')})(document.documentElement)`;
 
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html
-      lang="en"
-      className={`${sourceSans3.variable} ${cormorantGaramond.variable}`}
-    >
-      <body>{children}</body>
-      {gaId ? <GoogleAnalytics gaId={gaId} /> : null}
+    <html lang="en" className={`still ${serif.variable} ${sans.variable}`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: early }} />
+      </head>
+      <body>
+        {children}
+        <Analytics id={process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim()} />
+      </body>
     </html>
   );
 }
