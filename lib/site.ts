@@ -23,6 +23,7 @@ export const site = {
   google: { rating: 4.7, reviews: 89 },
   priceFrom: 2000,
   facebook: "https://www.facebook.com/pinushoteldaman/",
+  instagram: "https://www.instagram.com/pinushotel/",
   /** Public by design: every visitor's browser sees it. Netlify can override it with NEXT_PUBLIC_GA_MEASUREMENT_ID. */
   analyticsId: "G-VKJB1ZSM6S",
 } as const;

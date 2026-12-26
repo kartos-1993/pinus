@@ -9,6 +9,8 @@
 [build.environment]
   NODE_VERSION = "22"
   NEXT_TELEMETRY_DISABLED = "1"
+  # The Analytics ID is public by design, so finding it in the pages must not stop a deploy.
+  SECRETS_SCAN_OMIT_KEYS = "NEXT_PUBLIC_GA_MEASUREMENT_ID"
 
 # These file names change whenever their contents do, so browsers may keep them for a year.
 [[headers]]

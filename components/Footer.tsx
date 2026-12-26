@@ -34,6 +34,10 @@ export default function Footer({ home }: { home?: boolean }) {
           <a href={site.facebook} target="_blank" rel="noopener">
             Facebook
           </a>
+          <br />
+          <a href={site.instagram} target="_blank" rel="noopener">
+            Instagram
+          </a>
         </p>
         <nav aria-label="More pages">
           {pages.map((p) => (
