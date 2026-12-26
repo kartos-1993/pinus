@@ -49,7 +49,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body>
         {children}
-        <Analytics id={process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim()} />
+        <Analytics id={process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim() || site.analyticsId} />
       </body>
     </html>
   );

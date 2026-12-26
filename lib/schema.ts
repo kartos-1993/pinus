@@ -32,6 +32,7 @@ export const hotel = {
   },
   geo: { "@type": "GeoCoordinates", ...site.geo },
   hasMap: site.mapUrl,
+  sameAs: [site.facebook],
   amenityFeature: ["Wifi", "Restaurant", "Attached bathroom", "Conference hall", "Mountain view", "Barbecue"].map(amenity),
   contactPoint: {
     "@type": "ContactPoint",

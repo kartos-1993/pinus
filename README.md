@@ -22,7 +22,7 @@ Use Node 22.
 | Phone, email, address, map pin, Google rating | `lib/site.ts` |
 | Rooms, prices, room photos | `lib/rooms.ts` |
 | Home page sections | `components/home/` |
-| Information pages | `app/rooms`, `app/restaurant`, `app/conference-hall`, `app/things-to-do-in-daman`, `app/how-to-reach-daman` |
+| Information pages | `app/rooms`, `app/restaurant`, `app/conference-hall`, `app/things-to-do-in-daman`, `app/daman-snowfall`, `app/how-to-reach-daman` |
 | Colours and layout | `app/globals.css`, `app/pages.css` |
 
 ## Photos
@@ -38,7 +38,9 @@ The untouched camera originals are in `photos/originals`. They are not published
 
 ## Google Analytics
 
-The measurement ID comes from `NEXT_PUBLIC_GA_MEASUREMENT_ID` in `.env`, or from the same variable in Netlify.
+The measurement ID is `analyticsId` in `lib/site.ts`. It is public by design. `NEXT_PUBLIC_GA_MEASUREMENT_ID` in Netlify overrides it.
+
+Settings files (`.env`, `.env.local`) are ignored by git. Copy `.env.example` to start one.
 
 Events sent: `whatsapp_click`, `call_click`, `email_click`, `directions_click`, `book_click`, `view_room`, `choose_room`, `choose_dates`, `wipe_glass`, `forest_sound`.
 In Google Analytics, open Admin, then Key events, and mark `whatsapp_click` and `call_click`. Those are your booking requests.

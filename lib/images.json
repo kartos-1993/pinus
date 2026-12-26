@@ -1,6 +1,6 @@
 {
  "bathroom": {
-  "src": "/img/bathroom.2e08d672",
+  "src": "/img/pinus-hotel-daman-bathroom.2e08d672",
   "width": 2400,
   "height": 2730,
   "widths": [
@@ -13,7 +13,7 @@
   "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAACwBACdASoUABcAPu1osFAppaSiqAqpMB2JZQCqXA/CD9S8SaOkrVgVmgd0B+gAAP61NEzZ2jlTTvdpkQOlYQz1pks3oWN4zU88DG25AApZboUJWWc7LshdQcNXDj/r0cpj+bb/obm6rUwk5WckHZ/2szhjf53hA9V2gA+KMcCMjosZq7p1b4AA"
  },
  "blossom": {
-  "src": "/img/blossom.2999f1c7",
+  "src": "/img/pinus-hotel-daman-blossom.2999f1c7",
   "width": 1600,
   "height": 1200,
   "widths": [
@@ -25,7 +25,7 @@
   "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JYgCdEf/gLZEIpnKi44IegAD92YVRHKbgYKSboiqxu9Jb/VY9cbVzYzObu/Q+qjWV+kiq/d4oY+2vSEFX6j/KhNZCAweec0mFE3+ArqRZ1cuI/nVNE83XKAmfpUmWFxkAsLSHGVDa8ZddevGXX7RReYzRZkLZMfRkdAAA"
  },
  "buffet": {
-  "src": "/img/buffet.e6b96061",
+  "src": "/img/pinus-hotel-daman-buffet.e6b96061",
   "width": 1280,
   "height": 960,
   "widths": [
@@ -36,7 +36,7 @@
   "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JQBadAsCeo6WQhyh4pAD+SqdJ+H0xT7Nsuxl0/0PJxqZzEmf8xjx6Zq4ZT96NtdA98pqytiDuK/pJxMCuYSwnHDsIInQ5uSs1QgsJ3iIXBahn+66ImhdtRhn/ECN+c1R1mZ7tCtg9xViASE3ztYH4AAA="
  },
  "dining-hall": {
-  "src": "/img/dining-hall.d76d9b87",
+  "src": "/img/pinus-hotel-daman-dining-hall.d76d9b87",
   "width": 2048,
   "height": 1536,
   "widths": [
@@ -48,7 +48,7 @@
   "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JQBdgApl6oPVAAPxfjeVPLp8dHyROmtVQOLNn5BY2U5uaLxEFe2NkOHmReDdS9ATb6yj/x0k6GAu8m2YiHW3hoEcE/5iJWGPRvxPAAAA="
  },
  "dining": {
-  "src": "/img/dining.b0eee9f8",
+  "src": "/img/pinus-hotel-daman-dining.b0eee9f8",
   "width": 2048,
   "height": 1536,
   "widths": [
@@ -60,7 +60,7 @@
   "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JQBOgA+m9DI9Qc9LBTe+4AP6xZ8PHzXMohCJRdH8HnLC56TWOVIsA4uDnT6dgPw266GG16S6Hmu6BP5UdANzlK4obe70/KhCWQT+tOlAPmJC3StnifaqVYCSAAA=="
  },
  "event-guests": {
-  "src": "/img/event-guests.ec2b0223",
+  "src": "/img/pinus-hotel-daman-event-guests.ec2b0223",
   "width": 2560,
   "height": 1920,
   "widths": [
@@ -73,7 +73,7 @@
   "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JZwAAYWtz5jmlWi/s3eAA9z2R1ck7R3raOGAWAyS2gU9X2cYiWK4HVPdt7idthJh4sov1WP8VGDkpgaP1rrLZ3D+cQBiLtskOP7yawfVVVyJOxiu0Svxg52wbIAAA"
  },
  "event": {
-  "src": "/img/event.91dd3ad7",
+  "src": "/img/pinus-hotel-daman-event.91dd3ad7",
   "width": 2560,
   "height": 1920,
   "widths": [
@@ -86,7 +86,7 @@
   "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JZwBTBA/4BuwftulDu6CsAMLwDyRjGFnoEPcmZ9GmHxCI1oKQOJjWy7dnRopNozEnWcksTdohnuIsORS6SMM7JjJBlqNshNl+GqCfg1k5nl9b2yRxlxFR3CsCBv7uX+JpAhf0CRUkZ536jQAAAA=="
  },
  "fire": {
-  "src": "/img/fire.7e5a1bf4",
+  "src": "/img/pinus-hotel-daman-fire.7e5a1bf4",
   "width": 1440,
   "height": 1797,
   "widths": [
@@ -98,7 +98,7 @@
   "blur": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAAAQBgCdASoUABkAPu1ur1KppiQiqAgBMB2JbACsM1C7LSARRwXp/w85OUy5uYOTYaKDo0d4O1bAOgAA/vKxqrP1i3bX2um+VJLOVGJeJeGBcs8U97wkyWaOgHbt9poo2Un/VYDP9Y7xUAm91whLS+J/O4bQC8Yo5KGTt3DtKdfkkPlHsMhJl9hODHhe1ZQsi41f+LOdN/NDLBvUHRFJFVVeNDgRcPM42AJKUzJm51OcMa7bUibLar86uA5Vo9pqkvIRnFl9yq3pgx3Fx4gR42ADTNX2RdUiPhk/T6NOZx/tc6PS3OtoUHAuPAAAAA=="
  },
  "hill-tall": {
-  "src": "/img/hill-tall.ea86a171",
+  "src": "/img/pinus-hotel-daman-hill-tall.ea86a171",
   "width": 1500,
   "height": 2060,
   "widths": [
@@ -110,7 +110,7 @@
   "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAACQBQCdASoUABsAPu1iqE2ppaOiMAgBMB2JZAC7L8DLFpOWU5NptlQoV2zvj4CENz1hrZogAAD+U/0t9Bp8xb9C2VspMOheYys9DU9q9X/cLahh4/2nK6d3DMvJssxvVDDWB6yLLw4EQH080x1sfZ314IiF1jpNyHmHPThswlofBe6H/Ud/JCEgQOZRZIvw0g/cxjdxG4WTAh88Hfvmsf2KCaFNufuKp4Crjpfjz74y2L26WbAb3Y2OfFegAA=="
  },
  "hill": {
-  "src": "/img/hill.76cb63f8",
+  "src": "/img/pinus-hotel-daman-hill.76cb63f8",
   "width": 2624,
   "height": 1400,
   "widths": [
@@ -123,7 +123,7 @@
   "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwBACdASoUAAsAPu1iqk2ppaQiMAgBMB2JZACdMoADQ5WmSOjvsQpqnAAA/duxrOrY/wsPFj87R+E/E71H4O/cmCVJHqhXN4QahR7hMnUdl74cWv0x91iWlc1KhZ+wCsAiWRWVRWpQs8AA"
  },
  "mist": {
-  "src": "/img/mist.81e9874f",
+  "src": "/img/pinus-hotel-daman-mist.81e9874f",
   "width": 1800,
   "height": 520,
   "widths": [
@@ -132,7 +132,7 @@
   ]
  },
  "music": {
-  "src": "/img/music.e0517895",
+  "src": "/img/pinus-hotel-daman-music.e0517895",
   "width": 1500,
   "height": 1001,
   "widths": [
@@ -144,7 +144,7 @@
   "blur": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAADwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JbACdMoR3ABi/UXJlFV/oAP7N/95ZAzd1tvMQXbCwdHmFOs973jQhfT1kI16zhmTb0Ft+yh3UUnWqLXAdF0OkdQQRMvmgkUjM1GPRjhMk5ru227yAo9M/DnYRRsq9pueLdyXh7h1kjTxk1Rpa3M2CYzgPDMBfmA58ghCBAAA="
  },
  "prayer-flags": {
-  "src": "/img/prayer-flags.97e19327",
+  "src": "/img/pinus-hotel-daman-prayer-flags.97e19327",
   "width": 2880,
   "height": 2160,
   "widths": [
@@ -157,7 +157,7 @@
   "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JYgCsIMgDFqNaOC/n/negBdjwQAD+6sPKS4HoVyD2ixm92TjfwL4XYGwJIz1a+vMZGr92QJKlByfP36USmefYbhbIQeHgIQcvF7RIHJnmvktdb+0Y4I1HJrXJw/G0bjBHuO8rU31oU7fbljNnGXL+68s0FOESm/IUQAAA"
  },
  "ridge-phone": {
-  "src": "/img/ridge-phone.8534d0e1",
+  "src": "/img/pinus-hotel-daman-ridge-phone.8534d0e1",
   "width": 2240,
   "height": 1864,
   "widths": [
@@ -168,7 +168,7 @@
   "blur": "data:image/webp;base64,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"
  },
  "ridge": {
-  "src": "/img/ridge.1e2f6303",
+  "src": "/img/pinus-hotel-daman-ridge.1e2f6303",
   "width": 4000,
   "height": 1864,
   "widths": [
@@ -179,7 +179,7 @@
   "blur": "data:image/webp;base64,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"
  },
  "rooftop-land": {
-  "src": "/img/rooftop-land.75697372",
+  "src": "/img/pinus-hotel-daman-rooftop-land.75697372",
   "width": 3200,
   "height": 643,
   "widths": [
@@ -189,7 +189,7 @@
   ]
  },
  "rooftop-sky": {
-  "src": "/img/rooftop-sky.8d2fba5f",
+  "src": "/img/pinus-hotel-daman-rooftop-sky.8d2fba5f",
   "width": 3200,
   "height": 1111,
   "widths": [
@@ -199,7 +199,7 @@
   ]
  },
  "room-beds": {
-  "src": "/img/room-beds.d066ee2d",
+  "src": "/img/pinus-hotel-daman-room-beds.d066ee2d",
   "width": 2880,
   "height": 2160,
   "widths": [
@@ -212,7 +212,7 @@
   "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JQBOgBEBRnVHah+boG90gAAD+3oFpkH4yKkp9mGWjgbhsS6Lg8jItpisD4cTnMr0lldwN1DwElxsv34HukxMpCi55rYCGQq9yygddfwe/cAE48msEz+05vkElp2QA"
  },
  "room-twin": {
-  "src": "/img/room-twin.b4e56cd3",
+  "src": "/img/pinus-hotel-daman-room-twin.b4e56cd3",
   "width": 2380,
   "height": 1600,
   "widths": [
@@ -225,7 +225,7 @@
   "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JYgCw7A4JD4qzecJWAAD1PiFTZyCpuZ6YWcu/0FaZ3z8diGD0TBeSroS75BKnWig6skczhKrdKzpr5bApRA9cjefD9Qo99JoAAA=="
  },
  "room-view": {
-  "src": "/img/room-view.d6687b8d",
+  "src": "/img/pinus-hotel-daman-room-view.d6687b8d",
   "width": 2880,
   "height": 2117,
   "widths": [
@@ -238,7 +238,7 @@
   "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JYgCdMoAB2ff7sUQxzHFgAM4B2ienN8VwNDKKsNKxQI+36x1RJAz7MIU2zKt5+t5q4a+cf+nCfqBkzyjb/sUy07i2z5dgBe3GP9TMYaREvV/lTqvT+O0WxQkXIz9seZNnLYOWH3roFzeMS7QqAAAA"
  },
  "sky": {
-  "src": "/img/sky.369410c7",
+  "src": "/img/pinus-hotel-daman-sky.369410c7",
   "width": 1600,
   "height": 526,
   "widths": [
@@ -246,7 +246,7 @@
   ]
  },
  "steps": {
-  "src": "/img/steps.68d6c7de",
+  "src": "/img/pinus-hotel-daman-steps.68d6c7de",
   "width": 2400,
   "height": 3041,
   "widths": [
@@ -259,7 +259,7 @@
   "blur": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAAAQBgCdASoUABkAPu1urlKppiQiqAgBMB2JbAC22fqi2EzgPgnDKQwfuCQusNHWKNWbAmMkn9863oAA/ou+Zj1dKMSbdc5xd/4nCVg5Dle/o345qNCjEvB0hrH6AQLAEd1PkHfb/bBXeW1MJrGxMM8PZhojSuIPtbt7N8petB6VRsoicIQJRTQlNmkAmvTF+vOHLFwbIRwgxQ8l/xuXljGLYiuSToMAZycxlPT/7tuUuz+lc2ce5pswb4yH7rEru7ApyaUOtDHaAr50jzrpjwBRYN7JfWOZytoQrZ99V73G/C5TVwcfgAAA"
  },
  "stupa": {
-  "src": "/img/stupa.e1a0b7f7",
+  "src": "/img/pinus-hotel-daman-stupa.e1a0b7f7",
   "width": 1836,
   "height": 1828,
   "widths": [
@@ -271,7 +271,7 @@
   "blur": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAAAQBQCdASoUABQAPu1usFKppiSiqAgBMB2JZgCsMoAAqCipwd73g8dGa58Qw1lXC1IAAP7Nj+aSWDioiEHgKpWYnWnQy4fO+Iiow2nmxDF656SuPmiNhpIJplOIcRPP4YzrobeGS+ARKZGAAqMlRkL5jzb5cP3YrYgJwuzEl6MtWDAc5en8EUsUSANruqP+ORN8mktPyhnVIC4n6nVNIfkkRB5Rfn3/kuEl/AOhVLBIrUoopWJYAAAA"
  },
  "table": {
-  "src": "/img/table.43a12067",
+  "src": "/img/pinus-hotel-daman-table.43a12067",
   "width": 2560,
   "height": 1920,
   "widths": [
@@ -284,7 +284,7 @@
   "blur": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JaACdAywYYA1w0RvrmxYTmfVcgAD+xFh/aUoU2jcUKFmaiWyIEC9MczpGurhgj76E+ObvF84zaDIuJIBi1VsmQ9yzereDt3XHXQwzZAOoPDfG/+aCV4cUMLebP+WZugc6UgYx8W2ichz3cKJVVysbJrYJI0Q8AAA="
  },
  "terrace": {
-  "src": "/img/terrace.98c4d3cc",
+  "src": "/img/pinus-hotel-daman-terrace.98c4d3cc",
   "width": 1600,
   "height": 1200,
   "widths": [
@@ -296,7 +296,7 @@
   "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JZACdMoGv/qUB3sSiWRehwFhdziAA/t7dirSojnXP/80kL19DCwgS/m6AhqypFlfuIu20UKShrqUh9t2xKp7Ia1wOEAvr30c8Iuuba4ZAg180Jfhfrquskabgpc2H9L8UWpmkGLzRZ7UZL2XlOLImMsYakXh/WTdp7XwB1VgX6+QXoAA="
  },
  "treeline": {
-  "src": "/img/treeline.0a539039",
+  "src": "/img/pinus-hotel-daman-treeline.0a539039",
   "width": 4592,
   "height": 674,
   "widths": [
@@ -305,7 +305,7 @@
   ]
  },
  "valley": {
-  "src": "/img/valley.0d91a832",
+  "src": "/img/pinus-hotel-daman-valley.0d91a832",
   "width": 4000,
   "height": 1312,
   "widths": [
@@ -317,7 +317,7 @@
   "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAwCdASoUAAcAPu1iqU2ppaQiMAgBMB2JQBOgBDzslq0uAACjB4AA3QUswBzbjYNSsxb5AiALOpcQ/X6IBfVEsteguvWtd5ePrDbaLvzKtOXgAAA="
  },
  "view-tall": {
-  "src": "/img/view-tall.bf2449f6",
+  "src": "/img/pinus-hotel-daman-view-tall.bf2449f6",
   "width": 1225,
   "height": 1753,
   "widths": [
@@ -328,7 +328,7 @@
   "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoUAB0APu1mq08ppaOjKA1RMB2JZgCdAEJpw0UbIfXItjORSAD9Rl6S9PiqNAuCShrL/9H/d/hg3qn0K9ZeWAm2inzZc1Kp3AmSkTTGWx2nHcZDfbYo1h7841wZMxn+43BHx6ZYGcaRBG0dSviYkr6/4AOSS8cAAAA="
  },
  "window": {
-  "src": "/img/window.8fb2e28e",
+  "src": "/img/pinus-hotel-daman-window.8fb2e28e",
   "width": 2350,
   "height": 1440,
   "widths": [

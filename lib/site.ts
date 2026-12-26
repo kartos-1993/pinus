@@ -22,6 +22,9 @@ export const site = {
   /** Google rating as read on 26 December 2026. Update both numbers now and then. */
   google: { rating: 4.7, reviews: 89 },
   priceFrom: 2000,
+  facebook: "https://www.facebook.com/pinushoteldaman/",
+  /** Public by design: every visitor's browser sees it. Netlify can override it with NEXT_PUBLIC_GA_MEASUREMENT_ID. */
+  analyticsId: "G-VKJB1ZSM6S",
 } as const;
 
 export const nrs = (n: number) => `Nrs ${n.toLocaleString("en-IN")}`;
@@ -31,5 +34,6 @@ export const pages = [
   { href: "/restaurant", label: "Restaurant" },
   { href: "/conference-hall", label: "Conference hall" },
   { href: "/things-to-do-in-daman", label: "Things to do in Daman" },
+  { href: "/daman-snowfall", label: "Snowfall in Daman" },
   { href: "/how-to-reach-daman", label: "How to reach Daman" },
 ] as const;

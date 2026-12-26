@@ -30,6 +30,10 @@ export default function Footer({ home }: { home?: boolean }) {
           <a href={site.mapUrl} target="_blank" rel="noopener">
             Open in Google Maps
           </a>
+          <br />
+          <a href={site.facebook} target="_blank" rel="noopener">
+            Facebook
+          </a>
         </p>
         <nav aria-label="More pages">
           {pages.map((p) => (

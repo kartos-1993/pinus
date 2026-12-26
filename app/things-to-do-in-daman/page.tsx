@@ -10,7 +10,7 @@ export const metadata = meta(
 
 const questions = [
   { q: "When is the best time to visit Daman?", a: "Go in autumn, around September to November, for the clearest mountain views. Go around February and March for rhododendrons. Go in winter, December to February, for the chance of snow." },
-  { q: "Does it snow in Daman?", a: "Yes, some winters bring snow to the hills around Daman, mostly between December and February. It depends on the weather, so call us before you travel." },
+  { q: "Does it snow in Daman?", a: "Yes, some winters bring snow to the hills around Daman, most often in January and February. It depends on the weather, so call us before you travel." },
   { q: "Can you see Mount Everest from Daman?", a: "On a very clear day the view from Daman reaches from Dhaulagiri in the west to Everest in the east." },
   { q: "How high is Daman?", a: "Daman is about 2,322 metres above sea level. Pinus Hotel is a little lower on the road, at about 2,000 metres." },
   { q: "Is one night enough?", a: "One night gives you a sunset, a sunrise and a morning at the temple or garden. Stay two nights to do both slowly and leave room for a cloudy morning." },
@@ -53,7 +53,13 @@ export default function Page() {
           <a href="/how-to-reach-daman">See the roads to Daman</a>
         </p>
       </Split>
-      <Split title="Stay in for the evening" photo="fire" alt="Open fire with grilled food on a table">
+      <Split title="Play in the snow" photo="steps" alt="Stone steps and terraces at Pinus Hotel, on the hill below Daman">
+        <p>
+          Some winters bring snow to Daman, most often in January and February. It can close the road for a while, so plan a spare day.{" "}
+          <a href="/daman-snowfall">When it snows and how to go</a>
+        </p>
+      </Split>
+      <Split title="Stay in for the evening" photo="fire" alt="Open fire with grilled food on a table" flip>
         <p>Nights are cool even in summer. We light the barbecue, there is music while it cooks, and afterwards you can sit by the fire and look for stars.</p>
       </Split>
       <Questions title="Good to know before you come" items={questions} />
