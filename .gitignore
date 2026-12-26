@@ -25,8 +25,11 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# local env files
-.env*.local
+# settings and keys stay on your computer or in Netlify, never in the repository
+.env
+.env.*
+!.env.example
+*.key
 
 # vercel
 .vercel
@@ -35,3 +38,4 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 content.md
+.netlify

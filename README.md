@@ -1,34 +1,68 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Pinus Hotel website
 
-## Getting Started
+The site for Pinus Hotel, Daman, Nepal: https://pinushotel.com.np
 
-First, run the development server:
+Built with Next.js and exported as plain files. Netlify serves them from its CDN, so there is no server to go down.
+
+## Run it
 
 ```bash
-npm run dev
-# or
-yarn dev
+npm install
+npm run dev       # http://localhost:3000
+npm run build     # writes the finished site to out/
+npm run preview   # serves out/ locally
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Use Node 22.
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+## Change things
 
-[API routes](https://nextjs.org/docs/api-routes/introduction) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
+| What | Where |
+| --- | --- |
+| Phone, email, address, map pin, Google rating | `lib/site.ts` |
+| Rooms, prices, room photos | `lib/rooms.ts` |
+| Home page sections | `components/home/` |
+| Information pages | `app/rooms`, `app/restaurant`, `app/conference-hall`, `app/things-to-do-in-daman`, `app/daman-snowfall`, `app/how-to-reach-daman` |
+| Colours and layout | `app/globals.css`, `app/pages.css` |
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/api-routes/introduction) instead of React pages.
+## Photos
 
-## Learn More
+Finished photos live in `photos/web`. To change one, replace the file (keep its name) and run:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run images
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+This makes AVIF and WebP files in several sizes in `public/img` and a small preview for slow connections. Commit the changed files.
+The untouched camera originals are in `photos/originals`. They are not published with the site.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+## Google Analytics
 
-## Deploy on Vercel
+The measurement ID is `analyticsId` in `lib/site.ts`. It is public by design. `NEXT_PUBLIC_GA_MEASUREMENT_ID` in Netlify overrides it.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Settings files (`.env`, `.env.local`) are ignored by git. Copy `.env.example` to start one.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+Events sent: `whatsapp_click`, `call_click`, `email_click`, `directions_click`, `book_click`, `view_room`, `choose_room`, `choose_dates`, `wipe_glass`, `forest_sound`.
+In Google Analytics, open Admin, then Key events, and mark `whatsapp_click` and `call_click`. Those are your booking requests.
+
+## Google reviews
+
+The page shows eight reviews with the reviewers' small Google pictures. To show live reviews with full-size pictures:
+
+1. In Google Cloud, enable **Places API (New)** and create an API key limited to that API.
+2. Set a daily request limit on it, because Google charges for reviews beyond its free monthly amount.
+3. In Netlify, add the key as `GOOGLE_PLACES_API_KEY` under Environment variables, then redeploy.
+
+Never put this key in the code. Google returns up to five reviews at a time.
+
+## Slow or lost connections
+
+- All text, prices and contact links are in the HTML, so they show before any script or photo.
+- Phones download smaller photos. Photos further down load only when needed.
+- `public/sw.js` keeps visited pages and photos on the device. With no signal, visitors see their last copy or `public/offline.html` with the phone number.
+
+If you ever change how `sw.js` stores files, raise `VERSION` at the top of it.
+
+## Publishing
+
+Netlify reads `netlify.toml`: build command `npm run build`, publish folder `out`. Every push to `main` goes live. Every pull request gets its own preview link.
