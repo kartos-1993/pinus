@@ -1,3 +1,4 @@
+import { menu, prices } from "./menu";
 import { photoUrl, type PhotoName } from "./photos";
 import { rooms } from "./rooms";
 import { site } from "./site";
@@ -61,12 +62,41 @@ export const restaurant = {
   "@id": `${site.url}/restaurant#restaurant`,
   name: "Pinus Hotel Restaurant",
   url: abs("/restaurant"),
-  servesCuisine: ["Nepali", "International"],
+  servesCuisine: ["Nepali", "Thakali", "International"],
+  hasMenu: { "@id": `${site.url}/menu#menu` },
   telephone: site.phone,
   address: hotel.address,
   geo: hotel.geo,
   image: (["dining", "window", "table"] as const).map(img),
   containedInPlace: { "@id": HOTEL_ID },
+};
+
+export const foodMenu = {
+  "@type": "Menu",
+  "@id": `${site.url}/menu#menu`,
+  name: "Pinus Hotel food menu",
+  url: abs("/menu"),
+  inLanguage: "en",
+  hasMenuSection: menu.map((s) => ({
+    "@type": "MenuSection",
+    name: s.title,
+    ...(s.text && { description: s.text }),
+    url: abs(`/menu#${s.id}`),
+    hasMenuItem: s.groups.flatMap((g) =>
+      g.dishes.map((d) => ({
+        "@type": "MenuItem",
+        name: d.name,
+        ...(d.about && { description: d.about }),
+        ...(d.veg && { suitableForDiet: "https://schema.org/VegetarianDiet" }),
+        offers: prices(d).map(([option, price]) => ({
+          "@type": "Offer",
+          price,
+          priceCurrency: "NPR",
+          ...((option || g.per) && { name: option || g.per }),
+        })),
+      })),
+    ),
+  })),
 };
 
 export const hall = {

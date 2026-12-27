@@ -33,6 +33,7 @@ export const nrs = (n: number) => `Nrs ${n.toLocaleString("en-IN")}`;
 export const pages = [
   { href: "/rooms", label: "Rooms and prices" },
   { href: "/restaurant", label: "Restaurant" },
+  { href: "/menu", label: "Food menu" },
   { href: "/conference-hall", label: "Conference hall" },
   { href: "/things-to-do-in-daman", label: "Things to do in Daman" },
   { href: "/daman-snowfall", label: "Snowfall in Daman" },

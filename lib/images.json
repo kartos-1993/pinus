@@ -122,6 +122,126 @@
   ],
   "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwBACdASoUAAsAPu1iqk2ppaQiMAgBMB2JZACdMoADQ5WmSOjvsQpqnAAA/duxrOrY/wsPFj87R+E/E71H4O/cmCVJHqhXN4QahR7hMnUdl74cWv0x91iWlc1KhZ+wCsAiWRWVRWpQs8AA"
  },
+ "menu-barbecue": {
+  "src": "/img/menu-barbecue.8c52c2e7",
+  "width": 805,
+  "height": 603,
+  "widths": [
+   480,
+   800
+  ],
+  "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JYgCdIBgCzmnHlVuKLJLXdwj7NMAA/tTTroMUtwJoH0Xw6o9Uo57p+scZFp3X4/QRaTXKX3x3RRqGmBeaPCdM4IYraN8fa8aTej+/TFUjAKHPAU5hTYKN2ZHgZWmeS013tl4uW5ahESCBkicIuJgAAAA="
+ },
+ "menu-breakfast": {
+  "src": "/img/menu-breakfast.8b88ab1c",
+  "width": 1165,
+  "height": 873,
+  "widths": [
+   480,
+   800,
+   1165
+  ],
+  "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JbACdIDZgvRfjjZ5/Yx/V7KZxNMRw4AD+1hkPVN7aQyszpC2uC7ixhaj9/25EinhyKWyLsDg0AYE6pNg+4BchjMKex0+nIPAaUQ2uV1RCDmudBk8c0VQIXfVAewJx3dD6vN/SG+CjJNrDpF6mJrHLe9er71323Ub8skbQyJKjpZHAAAA="
+ },
+ "menu-fish": {
+  "src": "/img/menu-fish.dbef3bcf",
+  "width": 1126,
+  "height": 844,
+  "widths": [
+   480,
+   800,
+   1126
+  ],
+  "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JbACdMoACsgKS/Eg4ceYm3YAA90+W0gZujieqQ4jNR5ZLpkCx9u47oGLNH6Le/ALpwhpnP3DX1elOWs6kgYj3CVXt8OF1tSW/qegS41eE2fAKx2cNKjwBYC8iup/PMBlpOCgMS/nWohYD35BlEBBGAAA="
+ },
+ "menu-khaja": {
+  "src": "/img/menu-khaja.eb608aee",
+  "width": 1138,
+  "height": 853,
+  "widths": [
+   480,
+   800,
+   1138
+  ],
+  "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JZACdMoAlyBCRS2AvfXsvEVwA9977/7d7W6wsdFp99QytME5yu+62khBkP4Q94YEJWpZixzTU2DL+FzXZ7rCedr2VFuMsgDN5ogjqpW2ErGCfNTbrD0QVl0op95/Kr5u6K85QB2H4SApXKkW53ksxHD56d7SaKUFZD4qaInwolhafgAA="
+ },
+ "menu-mutton": {
+  "src": "/img/menu-mutton.459a6c44",
+  "width": 920,
+  "height": 690,
+  "widths": [
+   480,
+   800,
+   920
+  ],
+  "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAACQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JbACw/f/i2GGSoqMIPbiCnd5V/wAA/u/GpGKkrJKZPaZJ/OSUy/9F23yII403aK+KyhGoiPBEMw7yJzn4RTfld/L45XlHpq/Ilci6TMd9h1fjM8viEPqWHlku04o8vMFL7QWYdyGRN3fxtBiYOl8bJj2AAA=="
+ },
+ "menu-noodles": {
+  "src": "/img/menu-noodles.0ca823e0",
+  "width": 1040,
+  "height": 780,
+  "widths": [
+   480,
+   800,
+   1040
+  ],
+  "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAACwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JbACdMoGv/gPP4VuoLGM0Ngm1JqcAAPamj1EG/kDMqZ+jGNu+fqL+hhgp5y6V9qokR7LPKM0FZrMhzSOWPZrGFTusMESC2YJuoN0fvzA3za9cB0nQY4aEQ6G9U9gFgRNEEaJA/2x/ng6JU8bI/CnZSyJlgAAA"
+ },
+ "menu-snacks": {
+  "src": "/img/menu-snacks.a551ee97",
+  "width": 1146,
+  "height": 859,
+  "widths": [
+   480,
+   800,
+   1146
+  ],
+  "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JbACdMoR3AdA0sIUkluXtJ5JqA8AA/u1hFPNtwB/JPU6DNk6Ew0O4Etcgkf/qEKK/HMuZKok6TqdxS0Z92JdyApYtrfyzapacHVv/qz4X2vq7+aXVNgE0hqNcdm7xddlPkMbdNDrXMXH+rsE4exIAAAA="
+ },
+ "menu-soup": {
+  "src": "/img/menu-soup.10002529",
+  "width": 1106,
+  "height": 829,
+  "widths": [
+   480,
+   800,
+   1106
+  ],
+  "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAACQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JbAC7MoADg7TCVRbez2bOENOTZAAA/sjNwWq9SQBe1x0nqrNgCF0/FJRts/eJpBCS7jcP8q20c1Waw1rttd1oOdJWdr4BYM++w+DPv5/BVoIQ1iVJnaYd+fiBKogKrzZsslUY5bD/YzEj9/RUfIQA"
+ },
+ "menu-starters": {
+  "src": "/img/menu-starters.ca775265",
+  "width": 1080,
+  "height": 810,
+  "widths": [
+   480,
+   800,
+   1080
+  ],
+  "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JbACdMoADVMOeY1Sx2pmaXTpYAAD+xEe9bmCZRg9bTzs1LLGLIC2n9AF6qni//9fZs0daPsCkDPIHsJKX3pPEwkkCx0Ee7p2/YKcAQ2B0NsENKq4NVl9ueYnJ35ekiyCftxLZj5bbNgmH5xtt53GwjNnrkrw6VV2jzhYmPcAAAA=="
+ },
+ "menu-tea": {
+  "src": "/img/menu-tea.17d15b34",
+  "width": 1080,
+  "height": 810,
+  "widths": [
+   480,
+   800,
+   1080
+  ],
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQBACdASoUAA8APu1kqU2ppaQiMAgBMB2JYgDE2YukytyBLcpFRWclTpYAAP7tYQTdNSf9xp1UkTHisfhoSFaH3Sa9eR9q51E4cYVOF0VE+qgEzqo4yAR4IdgXOyL+DOJG3AAA"
+ },
+ "menu-thakali": {
+  "src": "/img/menu-thakali.0c7c6661",
+  "width": 984,
+  "height": 738,
+  "widths": [
+   480,
+   800,
+   984
+  ],
+  "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADQAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JZAC7AYwmWX9d7wr29mAA/jMvNmijKJeD9jdb6mc+Y7XJgpUJCgTVonESfeoJeb0sX1us4pi7P5tsFUcF6HNU+wRy3p7GGN7Ay2AduxBTAhYnNLM60jVImFYqotQ2No9syt6oBqO1A9RGKxxcyfatuqpVpgUA0Vbu7Oc8T4E4UxGgAAA="
+ },
  "mist": {
   "src": "/img/pinus-hotel-daman-mist.81e9874f",
   "width": 1800,

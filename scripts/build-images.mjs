@@ -42,8 +42,7 @@ const keep = new Set();
 /** Search engines read file names, so the hotel's own photos carry the hotel's name and place. */
 const HOTEL = "pinus-hotel-daman";
 /** Stock photos, used until the hotel has its own. They must not carry the hotel's name. */
-const STOCK = new Set(["fire", "music"]);
-const prefix = (name) => (STOCK.has(name) ? "evening" : HOTEL);
+const prefix = (name) => (name.startsWith("menu-") ? "" : ["fire", "music"].includes(name) ? "evening-" : `${HOTEL}-`);
 
 for (const file of (await readdir(SRC)).sort()) {
   const name = path.parse(file).name;
@@ -60,7 +59,7 @@ for (const file of (await readdir(SRC)).sort()) {
       ["avif", { quality: spec.avif ?? 50, effort: 5, chromaSubsampling: spec.sharpColour ? "4:4:4" : "4:2:0" }],
       ["webp", { quality: spec.webp ?? 78, effort: 5, smartSubsample: true }],
     ]) {
-      const target = `${prefix(name)}-${name}.${hash}-${w}.${ext}`;
+      const target = `${prefix(name)}${name}.${hash}-${w}.${ext}`;
       keep.add(target);
       if (existsSync(path.join(OUT, target))) continue;
       await sharp(input).resize({ width: w }).toFormat(ext, options).toFile(path.join(OUT, target));
@@ -74,7 +73,7 @@ for (const file of (await readdir(SRC)).sort()) {
       : null
     : await sharp(input).resize({ width: 20 }).webp({ quality: 40 }).toBuffer();
   manifest[name] = {
-    src: `/img/${prefix(name)}-${name}.${hash}`,
+    src: `/img/${prefix(name)}${name}.${hash}`,
     width,
     height,
     widths: sizes,
