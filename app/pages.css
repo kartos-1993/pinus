@@ -74,7 +74,7 @@ header.in+#menu .l a{font-size:clamp(34px,min(6.4svh,10.5vw),76px)}
 .msheet ul{margin:24px 0;border-top:1px solid #17402f2b}.msheet li{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #17402f2b}
 .mq{display:flex;align-items:center;flex:none}.mq span{min-width:34px;text-align:center;font-weight:600}.mq button{width:46px;height:46px;border:1px solid #17402f55;border-radius:50%;background:none;color:inherit;font:500 22px/1 var(--sans);cursor:pointer;touch-action:manipulation}
 .msheet>div>p{margin-top:auto;padding-bottom:18px}.msheet .btn{min-height:62px}
-.mnote{max-width:1700px;margin:auto;padding:clamp(44px,5vw,84px) var(--g) clamp(64px,8vw,130px);color:#4c6457}.mnote .vg{margin-left:0}.mnote p{max-width:44em}.mnote details{margin-top:14px}.mnote summary{cursor:pointer;font-weight:600;padding:8px 0}
+.mnote{max-width:1700px;margin:auto;padding:clamp(44px,5vw,84px) var(--g) clamp(64px,8vw,130px);color:#4c6457}.mnote .vg{margin-left:0}.mnote p{max-width:44em}.mnote details{margin-top:14px}.mnote details{font-size:15px}.mnote summary{cursor:pointer;padding:8px 0}
 @media(max-width:1080px){.mtools p{margin-left:0;flex-basis:100%}}
 @media(max-width:860px){
 .mpart{grid-template-columns:1fr;gap:24px}.mpic{position:static;margin:0 calc(var(--g)*-1 + 12px)}.mpic .cut{aspect-ratio:4/3;max-height:none}.two .mpic .cut{height:58vw}

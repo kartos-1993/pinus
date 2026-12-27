@@ -31,17 +31,15 @@ export default function Page() {
           marks dishes without meat, fish or egg. Please tell us about any allergy before you order.
         </p>
         <details>
-          <summary>About the photos</summary>
+          <summary>Photo credits</summary>
           <p>
-            The food photos show the same kinds of dish, but they were not taken in our kitchen, so your plate may look different. Cropped and
-            colour-corrected photos, shared under <a href={licence.url}>{licence.name}</a>:{" "}
             {credits.map((c, i) => (
               <span key={c.page}>
                 {i > 0 && ", "}
                 <a href={c.page}>{c.what}</a> by {c.by}
               </span>
             ))}
-            . Other food photos are from Unsplash.
+            . Cropped, <a href={licence.url}>{licence.name}</a>.
           </p>
         </details>
       </div>
