@@ -1,6 +1,5 @@
 import InnerPage from "@/components/InnerPage";
 import MenuBook from "@/components/MenuBook";
-import { credits, licence } from "@/lib/menu";
 import { meta } from "@/lib/meta";
 import { foodMenu, restaurant } from "@/lib/schema";
 
@@ -30,18 +29,6 @@ export default function Page() {
           </i>{" "}
           marks dishes without meat, fish or egg. Please tell us about any allergy before you order.
         </p>
-        <details>
-          <summary>Photo credits</summary>
-          <p>
-            {credits.map((c, i) => (
-              <span key={c.page}>
-                {i > 0 && ", "}
-                <a href={c.page}>{c.what}</a> by {c.by}
-              </span>
-            ))}
-            . Cropped, <a href={licence.url}>{licence.name}</a>.
-          </p>
-        </details>
       </div>
     </InnerPage>
   );

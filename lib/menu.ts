@@ -36,8 +36,8 @@ export const menu: Section[] = [
     short: "Specials",
     text: "The chef’s pick.",
     photo: "menu-mutton",
-    alt: "Dark, slow-cooked meat curry in a copper bowl",
-    extra: { photo: "menu-fish", alt: "Fried fish covered in sesame seeds" },
+    alt: "Meat curry with fresh coriander and dried red chilli",
+    extra: { photo: "menu-fish", alt: "Golden fried fish on a white plate" },
     groups: [
       {
         dishes: [
@@ -53,7 +53,7 @@ export const menu: Section[] = [
     short: "Thakali sets",
     text: "Every set comes with dal, vegetable curry, saag (greens), Thakali achar, gundruk achar (fermented greens), mula achar (radish), fried potato, salad, papad, yogurt and ghee.",
     photo: "menu-thakali",
-    alt: "Thakali set on a steel plate with rice, dal, curry, greens and pickles",
+    alt: "Thakali set on a brass plate with rice, greens, curry, pickles and papad",
     groups: [
       { dishes: [set("Veg Set", 300, 325, veg), set("Paneer Set", 400, 425, veg), set("Chicken Set", 400, 425), set("Fish Set", 450, 475), set("Mutton Set", 550, 575)] },
     ],
@@ -64,7 +64,7 @@ export const menu: Section[] = [
     short: "Khaja sets",
     text: "The Nepali afternoon plate: chiura (beaten rice), mixed achar, piro aalu (spicy potato), salad and bhatmas sandheko (spiced soybeans). Non-veg sets add their curry.",
     photo: "menu-khaja",
-    alt: "Khaja set with beaten rice, spiced meat, potato, egg and salad on a red plate",
+    alt: "Khaja set with beaten rice, spiced potato, meat, soybeans and greens in a leaf plate",
     groups: [
       {
         dishes: [
@@ -93,7 +93,7 @@ export const menu: Section[] = [
     short: "Nepali starters",
     text: "Choila is smoky meat tossed with spices and oil. Sandheko means mixed fresh with onion, chilli and lemon.",
     photo: "menu-starters",
-    alt: "Chicken choila with a dried red chilli and spring onion",
+    alt: "Spicy meat with coriander and green chilli in an iron dish",
     groups: [
       {
         dishes: [
@@ -128,7 +128,7 @@ export const menu: Section[] = [
     short: "Barbecue",
     text: "Cooked over the fire and priced by the kilo, so it is good for sharing.",
     photo: "menu-barbecue",
-    alt: "Marinated meat cooking on a charcoal grill",
+    alt: "Skewers of marinated chicken cooking over charcoal",
     groups: [
       {
         per: "per kg",
@@ -145,7 +145,7 @@ export const menu: Section[] = [
     title: "Continental corner",
     short: "Continental",
     photo: "menu-snacks",
-    alt: "Crisp golden pakoda on a dark plate",
+    alt: "French fries with coriander and a bowl of ketchup",
     groups: [
       {
         dishes: [
@@ -171,7 +171,7 @@ export const menu: Section[] = [
     title: "Noodles and fried rice",
     short: "Noodles and rice",
     photo: "menu-noodles",
-    alt: "Fried noodles with carrot, cabbage and green pepper",
+    alt: "Bowl of fried noodles with spring onion",
     groups: [
       {
         title: "Noodles",
@@ -224,7 +224,7 @@ export const menu: Section[] = [
     title: "Breakfast",
     short: "Breakfast",
     photo: "menu-breakfast",
-    alt: "Stack of pancakes with honey, banana and blueberries",
+    alt: "Pancakes with strawberries, kiwi and cherries on a white plate",
     groups: [
       {
         dishes: [
@@ -241,7 +241,7 @@ export const menu: Section[] = [
     title: "Tea, coffee and hot lemon",
     short: "Tea and coffee",
     photo: "menu-tea",
-    alt: "Two glasses of milk tea with rusks on a dark tray",
+    alt: "White cup of milk tea with two cookies",
     groups: [
       {
         dishes: [
@@ -259,12 +259,3 @@ export const menu: Section[] = [
 export const prices = (d: Dish): [string, number][] => (typeof d.price === "number" ? [["", d.price]] : Object.entries(d.price));
 /** The lowest price in the main group, so side dishes don’t count. */
 export const lowest = (s: Section) => Math.min(...s.groups[0].dishes.flatMap((d) => prices(d).map((p) => p[1])));
-
-/** Pictures under licences that ask for the photographer's name. */
-export const credits = [
-  { what: "Thakali set", by: "Gaurav Dhwaj Khadka", page: "https://commons.wikimedia.org/wiki/File:Chicken_Khana.jpg" },
-  { what: "Noodles", by: "Gaurav Dhwaj Khadka", page: "https://commons.wikimedia.org/wiki/File:Chowmein_1.jpg" },
-  { what: "Khaja set", by: "Relove3303", page: "https://commons.wikimedia.org/wiki/File:Khaja_set,_Kathmandu_,Nepal._DCS001.jpg" },
-  { what: "Chicken choila", by: "Rajivkilanashrestha", page: "https://commons.wikimedia.org/wiki/File:Chhwela.jpg" },
-];
-export const licence = { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0" };
