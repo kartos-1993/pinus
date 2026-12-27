@@ -22,6 +22,9 @@ export default function Page() {
     >
       <Split title="Nepali favourites and dishes from further away" photo="window" alt="Snow peaks seen through the tall windows of the dining room">
         <p>The kitchen cooks local and international food with local and organic produce from the hills around Daman.</p>
+        <p>
+          On the menu are Thakali sets, khaja, choila, barbecue by the kilo and more. <a href="/menu">See the full menu with prices</a>
+        </p>
         <p>Breakfast is included when you stay in the Double Bedroom Deluxe. Group packages include all meals.</p>
       </Split>
       <Split title="Room for the whole table" photo="table" alt="Guests sharing a sunny lunch at a long pine table" flip>

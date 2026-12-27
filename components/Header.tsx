@@ -11,6 +11,7 @@ const home = [
 const inner = [
   { href: "/rooms", label: "Rooms" },
   { href: "/restaurant", label: "Restaurant" },
+  { href: "/menu", label: "Food menu" },
   { href: "/conference-hall", label: "Events" },
   { href: "/things-to-do-in-daman", label: "Things to do" },
   { href: "/how-to-reach-daman", label: "Getting here" },

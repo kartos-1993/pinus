@@ -21,6 +21,7 @@ Use Node 22.
 | --- | --- |
 | Phone, email, address, map pin, Google rating | `lib/site.ts` |
 | Rooms, prices, room photos | `lib/rooms.ts` |
+| Food menu and its prices | `lib/menu.ts` |
 | Home page sections | `components/home/` |
 | Information pages | `app/rooms`, `app/restaurant`, `app/conference-hall`, `app/things-to-do-in-daman`, `app/daman-snowfall`, `app/how-to-reach-daman` |
 | Colours and layout | `app/globals.css`, `app/pages.css` |

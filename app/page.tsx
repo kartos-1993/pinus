@@ -6,6 +6,7 @@ import Book, { BookingBar } from "@/components/home/Book";
 import Clean from "@/components/home/Clean";
 import Days from "@/components/home/Days";
 import Dining from "@/components/home/Dining";
+import Menu from "@/components/home/Menu";
 import Events from "@/components/home/Events";
 import Guests from "@/components/home/Guests";
 import Hero from "@/components/home/Hero";
@@ -51,6 +52,7 @@ export default function Home() {
         <Clean />
         <Rooms />
         <Dining />
+        <Menu />
         <Days />
         <Guests />
         <Events />
